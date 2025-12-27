@@ -1,0 +1,172 @@
+<html>
+          <head>
+                    <style>
+                              .intro{
+                                        display:flex;
+                                        gap:50px;
+                              }
+                              h1{
+                                        color:brown;
+                                        
+                              }
+                              .del{
+                                        color:blue;
+                              }
+                              .bhi{
+                                        color:brown
+                              }
+                              .terms{
+                                        text-align: center;
+                              }
+                              span{
+                                        color:blue;
+                                        text-decoration: underline;
+
+                              }.intro{
+                                        background-color:lightgreen;
+                              }
+                              .nam{
+                                
+                                        display:flex;
+                                        gap:10px;
+                                        text-align: center;
+                              }
+                              input{
+                                        height:30px
+                                        
+                              }
+                              .login{
+                                        display: flex;
+                                      
+                                        gap:20%;
+                                        background-color:white;
+                                        margin-left: 23%;
+                                        margin-right: 25%;
+                                        padding-bottom: 25px;
+                                        padding: 25px;
+                                        padding-right: 15%;
+                                        border-radius: 5px;
+
+
+
+                              }
+                              button{
+                                        margin-left: 75%;
+                                        border-radius: 10px;
+                                    width:60px;
+                                    height:40px;
+                                    
+                                 
+                              }
+                            
+                              
+                              .emp{
+                                        
+                                        border: 1.5px solid black;
+                                        padding-left: 6px;
+                                        padding-right: 6px;
+                                        padding-bottom: 6px;
+                                      
+                                        background-color: aliceblue;
+                                        border-radius: 10px;
+                                        justify-content: center;
+
+                              }
+                              .mar{
+                                        padding-top: 30px;
+                                        padding-bottom: 30px;
+                                        background-color: pink;
+                                        padding-left: 4px;
+                                        text-align: right;
+                                        padding-right: 6px;
+                                        border-radius: 10px;
+                                        font-size: 20px;
+                                        color:aliceblue;
+                                        margin-bottom: 16%;
+                              }
+                              .student{
+                                          border: 1px solid black;
+                                        padding-left: 6px;
+                                        padding-right: 6px;
+                                        padding-bottom: 6px;
+                                      
+                                        background-color:rgba(247, 161, 56, 0.247);
+                                        border-radius: 10px;
+                                        justify-content: center;
+
+
+
+                              }
+                              .stu{
+                                          padding-top: 30px;
+                                        padding-bottom: 30px;
+                                        background-color: rgb(208, 58, 4);
+                                        padding-left: 4px;
+                                        text-align: right;
+                                        padding-right: 6px;
+                                        border-radius: 10px;
+                                        font-size: 20px;
+                                        color:white;
+                                        margin-bottom: 16%;
+
+                              }
+                              .col{
+                                        background-color: rgb(166, 63, 166);
+                              }
+                              .lo{
+                                        background-color: rgb(207, 58, 4);
+                              }
+                              marquee{
+                                font-size: 20px;
+                                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                                background-color:green;
+                              }
+                              body{
+                                background-color: antiquewhite;
+                              }
+
+                    </style>
+          </head>
+          <body>
+                    <div class="intro">
+                    <img src="https://www.pngkey.com/png/detail/244-2445261_shri-vishnu-engineering-college-for-women-vishnu-educational.png" alt="vishnu image" width=250px>
+                    <div class="bal">
+                    <h1>VISHNU INSTITUTE OF TECHNOLOGY</h1>
+                    <p class="del">(Approved by AICTE, New Delhi | Affilated by JNTUK)</p>
+                    <p class="bhi">Vishnupur,Bhimavaram,WestGodavari Dist -534 202 Ph:08816 251333,250819 Fax:08816250344</p>
+                    </div>
+                    </div>
+                    <div class="terms">
+                    <p>click<span><a href="register.html">here</a> </span>to register</p>
+                    <p>click<span> here</span> to Terms & Conditions for online payment</p>
+                    </div>
+                    <div class="login">
+                              <div class="emp">
+                                        <p class="mar">Employee login</p>
+                                        <div class="nam">
+                                                  <p >name: </p>
+                                                  <input type="text">
+                                                  
+                                        </div>
+                                        <div class="nam">
+                                                  <p>Password:</p>
+                                                  <input type="password">
+                                        </div>
+                                        <button class="col"><B>LOGIN</B></button>
+                              </div>
+                              <div class="student">
+                                        <p class="stu">Student login</p>
+                                        <div class="nam">
+                                                  <p>name:</p>
+                                                  <input type="text">
+                                        </div>
+                                        <div class="nam">
+                                                  <p>Password:</p>
+                                                  <input type="text">
+                                        </div>
+                                        <button class="lo"><B>LOGIN</B></button>
+                              </div>
+
+                    </div><br><br>
+          </body>
+</html>
